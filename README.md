@@ -28,3 +28,6 @@
 
 ### Xóa công việc
 ![Xóa công việc](04_XoaCongViec.png)
+## 5. Link chạy ứng dụng Expo Snack
+
+[Chạy thử ứng dụng TH03](https://snack.expo.dev/@tung9506/ludicrous-blue-tea)
